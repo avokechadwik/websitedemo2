@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Urban Bites</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Urban Bites</h1>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="darkBtn">🌙</button>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-content">
+        <h2>Best Street Food In Town</h2>
+        <p>Modern fast-food experience inspired by famous brands.</p>
+        <button class="order-btn">Order Now</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="cartBar" class="cart-bar">
+    🛒 Cart (<span id="cartCount">0</span>) - $<span id="cartTotal">0.00</span>
+  </div>
+
+  <section id="menu" class="menu">
+    <h2>Popular Meals</h2>
+
+    <div class="category-buttons">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="burger">Burgers</button>
+      <button class="filter-btn" data-category="pizza">Pizza</button>
+      <button class="filter-btn" data-category="chicken">Chicken</button>
+      <button class="filter-btn" data-category="pasta">Pasta</button>
+      <button class="filter-btn" data-category="fries">Fries</button>
+      <button class="filter-btn" data-category="drinks">Drinks</button>
+    </div>
+
+    <div class="cards">
+
+      <div class="card" data-food="burger">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1000" alt="Burger">
+        <h3>Classic Burger</h3>
+        <p>$9.99</p>
+        <button class="add-to-cart-btn" data-name="Classic Burger" data-price="9.99">+</button>
+      </div>
+
+      <div class="card" data-food="burger">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1000" alt="Cheese Burger">
+        <h3>Double Cheese Burger</h3>
+        <p>$11.99</p>
+        <button class="add-to-cart-btn" data-name="Double Cheese Burger" data-price="11.99">+</button>
+      </div>
+
+      <div class="card" data-food="burger">
+        <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?q=80&w=1000" alt="BBQ Burger">
+        <h3>Smokey BBQ Burger</h3>
+        <p>$12.49</p>
+        <button class="add-to-cart-btn" data-name="Smokey BBQ Burger" data-price="12.49">+</button>
+      </div>
+
+      <div class="card" data-food="pizza">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1000" alt="Pizza">
+        <h3>Margherita Pizza</h3>
+        <p>$12.99</p>
+        <button class="add-to-cart-btn" data-name="Margherita Pizza" data-price="12.99">+</button>
+      </div>
+
+      <div class="card" data-food="pizza">
+        <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?q=80&w=1000" alt="Pepperoni Pizza">
+        <h3>Pepperoni Pizza</h3>
+        <p>$14.99</p>
+        <button class="add-to-cart-btn" data-name="Pepperoni Pizza" data-price="14.99">+</button>
+      </div>
+
+      <div class="card" data-food="chicken">
+        <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?q=80&w=1000" alt="Chicken">
+        <h3>Fried Chicken Crispy</h3>
+        <p>$10.49</p>
+        <button class="add-to-cart-btn" data-name="Fried Chicken Crispy" data-price="10.49">+</button>
+      </div>
+
+      <div class="card" data-food="chicken">
+        <img src="https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?q=80&w=1000" alt="Spicy Wings">
+        <h3>Spicy Buffalo Wings</h3>
+        <p>$8.99</p>
+        <button class="add-to-cart-btn" data-name="Spicy Buffalo Wings" data-price="8.99">+</button>
+      </div>
+
+      <div class="card" data-food="pasta">
+        <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?q=80&w=1000" alt="Pasta">
+        <h3>Italian Pasta Alfredo</h3>
+        <p>$11.99</p>
+        <button class="add-to-cart-btn" data-name="Italian Pasta Alfredo" data-price="11.99">+</button>
+      </div>
+
+      <div class="card" data-food="pasta">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1000" alt="Mac and Cheese">
+        <h3>Creamy Mac & Cheese</h3>
+        <p>$9.49</p>
+        <button class="add-to-cart-btn" data-name="Creamy Mac & Cheese" data-price="9.49">+</button>
+      </div>
+
+      <div class="card" data-food="fries">
+        <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?q=80&w=1000" alt="Fries">
+        <h3>Crispy French Fries</h3>
+        <p>$4.99</p>
+        <button class="add-to-cart-btn" data-name="Crispy French Fries" data-price="4.99">+</button>
+      </div>
+
+      <div class="card" data-food="fries">
+        <img src="https://images.unsplash.com/photo-1585109649139-366815a0d713?q=80&w=1000" alt="Cheese Fries">
+        <h3>Cheddar Cheese Fries</h3>
+        <p>$6.49</p>
+        <button class="add-to-cart-btn" data-name="Cheddar Cheese Fries" data-price="6.49">+</button>
+      </div>
+
+      <div class="card" data-food="drinks">
+        <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?q=80&w=1000" alt="Ice Cold Cola">
+        <h3>Ice Cold Cola</h3>
+        <p>$2.49</p>
+        <button class="add-to-cart-btn" data-name="Ice Cold Cola" data-price="2.49">+</button>
+      </div>
+
+      <div class="card" data-food="drinks">
+        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=1000" alt="Fresh Orange Juice">
+        <h3>Fresh Orange Juice</h3>
+        <p>$3.99</p>
+        <button class="add-to-cart-btn" data-name="Fresh Orange Juice" data-price="3.99">+</button>
+      </div>
+
+      <div class="card" data-food="drinks">
+        <img src="https://images.unsplash.com/photo-1546171753-97d7676e4602?q=80&w=1000" alt="Lime Mojito">
+        <h3>Mint Lime Mojito</h3>
+        <p>$4.49</p>
+        <button class="add-to-cart-btn" data-name="Mint Lime Mojito" data-price="4.49">+</button>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <h2>Our Restaurant</h2>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1000">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1000">
+      <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1000">
+    </div>
+  </section>
+
+  <div id="orderModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <h3>Shopping Cart</h3>
+      
+      <div id="cartSummary">Your cart is empty.</div>
+      
+      <form id="telegramOrderForm">
+        <h4 style="margin-bottom: 15px; color: #ff3c00; font-size: 18px;">Delivery Details</h4>
+        <input type="text" id="customerName" placeholder="Your Name" required>
+        <input type="text" id="customerPhone" placeholder="Phone Number" required>
+        <input type="text" id="customerAddress" placeholder="Delivery Address" required>
+        <button type="submit" class="submit-order-btn">Submit Order via Telegram 🚀</button>
+      </form>
+    </div>
+  </div>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Urban Bites | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
